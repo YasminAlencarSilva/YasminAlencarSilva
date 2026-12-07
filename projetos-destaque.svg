@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1024" viewBox="0 0 1200 1024">
+<defs>
+ <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10241e"/><stop offset=".45" stop-color="#100f18"/><stop offset="1" stop-color="#32203e"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b19"/><stop offset=".55" stop-color="#25111f"/><stop offset="1" stop-color="#311d35"/></linearGradient>
+ <radialGradient id="purple"><stop stop-color="#a855f7" stop-opacity=".30"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+ <radialGradient id="pink"><stop stop-color="#fb7185" stop-opacity=".22"/><stop offset="1" stop-color="#fb7185" stop-opacity="0"/></radialGradient>
+ <clipPath id="heroClip"><rect x="28" y="28" width="1144" height="430" rx="28"/></clipPath>
+ <clipPath id="aboutClip"><rect x="28" y="486" width="770" height="282" rx="26"/></clipPath>
+ <clipPath id="card1Clip"><rect x="820" y="486" width="352" height="130" rx="24"/></clipPath>
+ <clipPath id="card2Clip"><rect x="820" y="638" width="352" height="130" rx="24"/></clipPath>
+ <clipPath id="techClip"><rect x="28" y="796" width="1144" height="200" rx="26"/></clipPath>
+</defs>
+<rect width="1200" height="1024" fill="#0c0f14"/>
+<rect x="28" y="28" width="1144" height="430" rx="28" fill="url(#hero)"/>
+<g clip-path="url(#heroClip)">
+ <circle cx="1020" cy="100" r="320" fill="url(#pink)"/><circle cx="170" cy="400" r="330" fill="url(#purple)"/>
+ <g fill="none" stroke="#c4b5fd" stroke-opacity=".14">
+  <circle cx="600" cy="235" r="105"><animate attributeName="r" values="105;112;105" dur="6s" repeatCount="indefinite"/></circle>
+  <circle cx="600" cy="235" r="165"><animate attributeName="r" values="165;173;165" dur="8s" repeatCount="indefinite"/></circle>
+  <circle cx="600" cy="235" r="225"><animateTransform attributeName="transform" type="rotate" from="0 600 235" to="360 600 235" dur="70s" repeatCount="indefinite"/></circle>
+  <circle cx="600" cy="235" r="285"><animateTransform attributeName="transform" type="rotate" from="360 600 235" to="0 600 235" dur="95s" repeatCount="indefinite"/></circle>
+ </g>
+ <g>
+  <circle cx="600" cy="235" r="4" fill="#c4b5fd"><animateMotion dur="9s" repeatCount="indefinite" path="M0 0 A150 150 0 1 1 1 0"/></circle>
+  <circle cx="600" cy="235" r="3" fill="#f9a8d4"><animateMotion dur="13s" repeatCount="indefinite" path="M0 0 A210 210 0 1 0 1 0"/></circle>
+ </g>
+</g>
+<text x="600" y="220" text-anchor="middle" fill="#faf7ff" font-family="Inter,Segoe UI,Arial" font-size="76" font-weight="750">Yasmin Alencar</text>
+<text x="600" y="270" text-anchor="middle" fill="#e9d5ff" font-family="Inter,Segoe UI,Arial" font-size="24" letter-spacing="4">DESENVOLVEDORA FRONT-END EM FORMAÇÃO</text>
+<g font-family="Inter,Segoe UI,Arial" font-size="20" fill="#f5f3ff" text-anchor="middle">
+ <g><rect x="345" y="320" width="130" height="46" rx="23" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".17"/><text x="410" y="349">web</text></g>
+ <g><rect x="490" y="320" width="180" height="46" rx="23" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".17"/><text x="580" y="349">UI / UX</text></g>
+ <g><rect x="685" y="320" width="160" height="46" rx="23" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".17"/><text x="765" y="349">creative code</text></g>
+</g>
+<rect x="28" y="486" width="770" height="282" rx="26" fill="url(#panel)"/>
+<g clip-path="url(#aboutClip)">
+ <circle cx="720" cy="610" r="230" fill="url(#pink)"/>
+ <g fill="none" stroke="#f9a8d4" stroke-opacity=".14">
+  <path d="M400 550 C500 490 520 650 620 570 S760 540 800 610"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M400 550 C500 490 520 650 620 570 S760 540 800 610;M400 570 C500 650 520 490 620 590 S760 620 800 580;M400 550 C500 490 520 650 620 570 S760 540 800 610"/></path>
+  <path d="M390 570 C490 510 530 670 630 590 S760 560 800 630"/><path d="M390 590 C490 530 530 690 630 610 S760 580 800 650"/>
+ </g>
+</g>
+<text x="72" y="552" fill="#e9d5ff" font-family="Inter,Arial" font-size="19" font-weight="700" letter-spacing="4">SOBRE MIM</text>
+<text x="72" y="628" fill="#faf7ff" font-family="Inter,Arial" font-size="43" font-weight="700">Transformo ideias em</text>
+<text x="72" y="680" fill="#faf7ff" font-family="Inter,Arial" font-size="43" font-weight="700">experiências digitais.</text>
+<text x="72" y="727" fill="#e5d9ef" font-family="Inter,Arial" font-size="23">Desenvolvimento web, interfaces e experiências.</text>
+<rect x="820" y="486" width="352" height="130" rx="24" fill="#171526"/>
+<g clip-path="url(#card1Clip)">
+ <circle cx="996" cy="550" r="105" fill="url(#purple)"/>
+ <g fill="none" stroke="#a78bfa" stroke-opacity=".16"><circle cx="996" cy="550" r="46"/><circle cx="996" cy="550" r="70"/><circle cx="996" cy="550" r="94"><animateTransform attributeName="transform" type="rotate" from="0 996 550" to="360 996 550" dur="35s" repeatCount="indefinite"/></circle></g>
+</g>
+<text x="996" y="558" text-anchor="middle" fill="#d8b4fe" font-family="Arial" font-size="38">&lt;/&gt;</text><text x="996" y="592" text-anchor="middle" fill="#faf7ff" font-family="Inter,Arial" font-size="23" font-weight="700">Interfaces web</text>
+<rect x="820" y="638" width="352" height="130" rx="24" fill="#171526"/>
+<g clip-path="url(#card2Clip)">
+ <circle cx="996" cy="700" r="105" fill="url(#pink)"/>
+ <g fill="none" stroke="#a78bfa" stroke-opacity=".16"><circle cx="996" cy="700" r="46"/><circle cx="996" cy="700" r="70"/><circle cx="996" cy="700" r="94"><animateTransform attributeName="transform" type="rotate" from="360 996 700" to="0 996 700" dur="42s" repeatCount="indefinite"/></circle></g>
+</g>
+<rect x="974" y="671" width="44" height="29" rx="4" fill="none" stroke="#c4b5fd" stroke-width="3"/><path d="M996 701v8m-14 0h28" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
+<text x="996" y="742" text-anchor="middle" fill="#faf7ff" font-family="Inter,Arial" font-size="23" font-weight="700">Projetos criativos</text>
+<rect x="28" y="796" width="1144" height="200" rx="26" fill="url(#panel)"/>
+<g clip-path="url(#techClip)">
+ <circle cx="160" cy="970" r="210" fill="url(#purple)"/><circle cx="1080" cy="820" r="200" fill="url(#pink)"/>
+</g>
+<text x="600" y="850" text-anchor="middle" fill="#e9d5ff" font-family="Inter,Arial" font-size="20" font-weight="700" letter-spacing="5">TECNOLOGIAS</text>
+<g font-family="Inter,Arial" font-size="20" fill="#faf7ff" text-anchor="middle">
+ <g><rect x="105" y="890" width="150" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".16"/><text x="180" y="921">React</text></g>
+ <g><rect x="270" y="890" width="175" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".16"/><text x="357" y="921">Next.js</text></g>
+ <g><rect x="460" y="890" width="190" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".16"/><text x="555" y="921">TypeScript</text></g>
+ <g><rect x="665" y="890" width="170" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".16"/><text x="750" y="921">JavaScript</text></g>
+ <g><rect x="850" y="890" width="135" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".16"/><text x="917" y="921">Node.js</text></g>
+ <g><rect x="1000" y="890" width="115" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".16"/><text x="1057" y="921">Git</text></g>
+</g>
+</svg>
