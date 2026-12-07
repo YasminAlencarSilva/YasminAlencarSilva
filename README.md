@@ -6,7 +6,7 @@
        alt="Yasmin Alencar"/>
 </p>
 
-<br/>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/yasmin-alencar-ads-developer/">
     <img src="./linkedin-yasmin-animado.svg" width="32%">
