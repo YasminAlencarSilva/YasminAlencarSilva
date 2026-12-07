@@ -10,7 +10,7 @@
 
 <!-- PROJETOS EM DESTAQUE -->
 <p align="center">
-  <img src="./projetos-destaque-yasmin-animado.svg"
+  <img src="./projetos-destaque-yasmin-mesmo-layout.svg"
        width="100%"
        alt="Projetos em destaque"/>
 </p>
