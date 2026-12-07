@@ -6,6 +6,13 @@
        alt="Yasmin Alencar"/>
 </p>
 
+<p align="center">
+  <img
+    src="./formacao-certificacoes-yasmin.svg"
+    width="100%"
+    alt="Formação e certificações de Yasmin Alencar"
+  />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yasmin-alencar-ads-developer/">
