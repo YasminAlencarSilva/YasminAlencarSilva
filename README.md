@@ -8,7 +8,7 @@
 
 <br/>
 <p align="center">
-  <a href="www.linkedin.com/in/yasmin-alencar-ab4a743aa">
+  <a href="https://www.linkedin.com/in/yasmin-alencar-ads-developer/">
     <img src="./linkedin-yasmin-animado.svg" width="32%">
   </a>
   <a href="https://portfolio-dev-yas.netlify.app/">
